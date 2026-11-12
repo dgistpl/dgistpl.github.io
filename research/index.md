@@ -68,6 +68,10 @@ permalink: /research/
 Our research group aims to develop programming language technologies for addressing challenges in various computer science domains. We focus on designing domain-specific programming languages (DSLs) that can describe solutions to problems and developing program synthesis algorithms to automatically find these solutions.
 </p>
 
+<p style="text-align: center; margin-bottom: 40px;">
+  <a href="/conferences/" class="btn btn--info"><i class="far fa-calendar-alt"></i> Conference Deadlines</a>
+</p>
+
 ## Research Areas
 
 <div class="research-area">
