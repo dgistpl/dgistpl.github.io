@@ -1,3 +1,11 @@
+- year: 2027
+  papers:
+    - title: "A Framework for Co-Designing Parametric Pointer Analyses (Accepted)"
+      authors: "Minseok Jeon, Sanggyu Oh, Hakjoo Oh"
+      venue: "OOPSLA 2027: ACM Conference on Object-Oriented Programming, Systems, Languages, and Applications"
+      venue_url: "https://conf.researchr.org/track/splash-2027/splashoopsla2027"
+
+
 - year: 2026
   papers:
     - title: "ProgNet: Program-Grounded Evidence Composition for Interpretable Graph Classification"
