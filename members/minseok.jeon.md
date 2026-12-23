@@ -47,6 +47,8 @@ My research focuses on developing domain-specific languages (DSLs) and program s
 ## Professional Activities
 
 + Committee Members
+  + [POPL 2028](https://conf.researchr.org/series/POPL): ACM SIGPLAN Symposium on Principles of Programming Languages
+  + [SOAP 2027](https://pldi27.sigplan.org/home/SOAP-2027): ACM SIGPLAN Workshop on the State of the Art of Program Analysis
   + [NSAD 2026](https://conf.researchr.org/series/nsad): ACM SIGPLAN International Workshop on Numerical and Symbolic Abstract Domains
   + [SOAP 2026](https://pldi26.sigplan.org/home/SOAP-2026): ACM SIGPLAN Workshop on the State of the Art of Program Analysis
   + [ICFP 2025](https://icfp25.sigplan.org/track/icfp-2025-papers): ACM SIGPLAN International Conference on Functional Programming
